@@ -14,7 +14,7 @@
     "chainguard-registry-auth": "./src/main.js"
   },
   "devDependencies": {
-    "mocha": "^10.0.0",
+    "mocha": "^11.7.5",
     "prettier": "^3.0.0",
     "rewire": "^7.0.0"
   },
