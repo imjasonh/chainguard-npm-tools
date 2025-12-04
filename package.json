@@ -1,0 +1,32 @@
+{
+  "name": "chainguard-registry-auth",
+  "version": "0.1.0",
+  "description": "chainguard-registry-auth is an npm module that allows you to configure npm to pull Chainguard Libraries using chainctl authentication.",
+  "main": "./src/main.js",
+  "repository": "chainguard-dev/chainguard-npm-tools",
+  "author": "Chainguard",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "yargs": "^17.1.1"
+  },
+  "bin": {
+    "chainguard-registry-auth": "./src/main.js"
+  },
+  "devDependencies": {
+    "mocha": "^10.0.0",
+    "prettier": "^3.0.0",
+    "rewire": "^7.0.0"
+  },
+  "scripts": {
+    "test": "mocha",
+    "format": "prettier --write \"src/**/*.js\" \"test/**/*.js\"",
+    "format:check": "prettier --check \"src/**/*.js\" \"test/**/*.js\""
+  },
+  "keywords": [
+    "chainguard",
+    "registry",
+    "npm",
+    "auth"
+  ]
+}
